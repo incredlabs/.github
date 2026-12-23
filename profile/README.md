@@ -36,6 +36,21 @@ Agents query constantly, need every answer to carry its sources, and need to kno
 | **[ORMDB](https://github.com/incredlabs/ormdb)** | The database that speaks ORM natively: fetch whole object graphs in one round-trip, with no N+1 queries. [Site](https://ormdb.incredlabs.com) |
 | **[Liath](https://github.com/incredlabs/liath)** · **[liath-rs](https://github.com/incredlabs/liath-rs)** | Programmable memory for agents: key-value, vector search and embeddings, queried with sandboxed Lua. [Site](https://liath.incredlabs.com) |
 
+### Contribute
+
+All three open-source repositories take contributions. Comment on an issue to claim it.
+
+**Pick a track:**
+
+- **Rust** (ORMDB, liath-rs): [good first issues](https://github.com/search?q=repo:incredlabs/ormdb+repo:incredlabs/liath-rs+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **Lua and Python** (Liath): [good first issues](https://github.com/search?q=repo:incredlabs/liath+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **No code: docs and write-ups**: [documentation issues](https://github.com/search?q=org:incredlabs+is:issue+is:open+label:documentation&type=issues)
+- **Integrations** (LangChain, monitoring): [integration issues](https://github.com/search?q=org:incredlabs+is:issue+is:open+label:integration&type=issues)
+
+**Finished one? Try a second project:** Liath and liath-rs are the same programmable memory, as a Python package and as a Rust crate, so a feature or fix in one is often wanted in the other.
+
+Merged a pull request? Add yourself to **[incredlabs talent](https://github.com/incredlabs/talent)**, where your page links your merged work ([how to join](https://github.com/incredlabs/talent/blob/main/JOINING.md)). More in the [contributing guide](https://github.com/incredlabs/.github/blob/main/CONTRIBUTING.md) and [standing out as a contributor](https://github.com/incredlabs/.github/blob/main/STANDING-OUT.md).
+
 Questions, ideas and design discussion: **[github.com/orgs/incredlabs/discussions](https://github.com/orgs/incredlabs/discussions)**.
 
 <sub>incredlabs · <a href="mailto:contact@incredlabs.com">contact@incredlabs.com</a></sub>
